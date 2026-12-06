@@ -7689,6 +7689,102 @@
    },
    "factores": "Funciona y es británica, con diseño de época llamativo y buen atractivo para coleccionistas de autos y accesorios de carretera. Es plástico común y de fabricante desconocido, por eso no pasa de decenas de miles. Referencias (avisos, no ventas cerradas): un Road Saver en eBay EE.UU. a US$15,99, sin probar (https://www.ebay.com/itm/273010026987); lámparas británicas similares: Pifco unos £12–£18 (https://www.ebay.co.uk/itm/287476620532) y Ever Ready Motormate unos £18–£25 (https://www.ebay.ie/itm/820063723460). No se encontró ninguna venta cerrada ni aviso en Chile.",
    "confianza": "Media-baja"
-  }
+  },
+ {
+  "id": "RX-231",
+  "nombre": "Reloj de campo Columbia 100 Meters con fecha",
+  "categoria": "Relojes",
+  "grupo": "Electrónica retro",
+  "origen": "Columbia Sportswear (marca de EE. UU.; fabricante del reloj sin confirmar), probablemente años 90",
+  "materiales": "Caja metálica gris acero, correa de cuero/tela negra con desgaste, cristal",
+  "marcas": "'Columbia' y '100 METERS' en la esfera",
+  "estado": "Bueno, estimado desde fotos. Correa con desgaste visible. Funcionamiento sin probar.",
+  "descripcion": "Reloj de campo Columbia 100 Meters con fecha. Columbia Sportswear (marca de EE. UU.; fabricante del reloj sin confirmar), probablemente años 90. Bueno, estimado desde fotos. Correa con desgaste visible. Funcionamiento sin probar. Esfera blanca con números verdes, marcaje de 24 horas al interior, ventana de fecha a las 3 y bisel giratorio con marcador triangular.",
+  "fotos": [
+   "2-rx-231-1.jpg"
+  ],
+  "tasado": true,
+  "estado_pieza": "Bueno",
+  "precios": {
+   "excelente": [
+    25000,
+    45000
+   ],
+   "bueno": [
+    15000,
+    28000
+   ],
+   "regular": [
+    7000,
+    14000
+   ]
+  },
+  "factores": "Reloj de campo (field watch) estilo militar. Columbia Sportswear vendió relojes con códigos de modelo tipo CL-7028 o CL7269, no confirmados para esta pieza. Precios estimados desde avisos internacionales (Poshmark US$32, Etsy US$70 por piezas similares); no hay ventas cerradas en Chile.",
+  "confianza": "Media-baja"
+ },
+ {
+  "id": "RX-232",
+  "nombre": "Reloj suizo de cuerda Delbana de dama, 17 rubíes Incabloc",
+  "categoria": "Relojes",
+  "grupo": "Electrónica retro",
+  "origen": "Delbana, Grenchen, Suiza, probablemente años 50–60",
+  "materiales": "Caja dorada con el chapado gastado (se ve tono latón/cobre), correa de cuero negro en mal estado, cristal rayado",
+  "marcas": "'DELBANA', '17 JEWELS' e 'INCABLOC' en la esfera",
+  "estado": "Regular: chapado gastado, esfera con manchas y rayas, cristal rayado, correa en mal estado. Funcionamiento sin probar.",
+  "descripcion": "Reloj suizo de cuerda Delbana de dama, 17 rubíes Incabloc. Delbana, Grenchen, Suiza, probablemente años 50–60. Regular: chapado gastado, esfera con manchas y rayas, cristal rayado, correa en mal estado. Funcionamiento sin probar. Tamaño de dama pequeño (~24–28 mm, sin confirmar).",
+  "fotos": [
+   "3-rx-232-1.jpg"
+  ],
+  "tasado": true,
+  "estado_pieza": "Regular",
+  "precios": {
+   "excelente": [
+    90000,
+    150000
+   ],
+   "bueno": [
+    45000,
+    80000
+   ],
+   "regular": [
+    25000,
+    45000
+   ]
+  },
+  "factores": "Delbana es una marca de Grenchen (Suiza) fundada por Goliardo Della Balda en 1934, con su auge en los años 50–60. Comparables: Delbana chapado en oro c.1960 estimado €213–255 en subasta (OneBid, sin vender), £60–154 rematados en Barnebys, £42 en Vinted. Los Delbana de oro macizo 18K valen €500–800, pero este es chapado, no comparable.",
+  "confianza": "Media-baja"
+ },
+ {
+  "id": "RX-233",
+  "nombre": "Reloj de dama Swiss Military 96019, esfera negra con cruz roja",
+  "categoria": "Relojes",
+  "grupo": "Electrónica retro",
+  "origen": "Marca 'Swiss Military' (fabricante sin confirmar; el nombre lo han usado varias empresas), Suiza, probablemente años 90",
+  "materiales": "Acero inoxidable y tono dorado (bisel de metal base según el grabado del fondo), brazalete dos tonos",
+  "marcas": "'SWISS MILITARY' con cruz roja en la esfera; fondo grabado 'STAINLESS STEEL BACK', '96019', '5 ATM', 'SWISS MOVT', '...METAL BEZEL'",
+  "estado": "Bueno, estimado desde fotos. Funcionamiento sin probar.",
+  "descripcion": "Reloj de dama Swiss Military 96019, esfera negra con cruz roja. Marca 'Swiss Military' (fabricante sin confirmar; el nombre lo han usado varias empresas), Suiza, probablemente años 90. Bueno, estimado desde fotos. Funcionamiento sin probar. Cuarzo, fecha a las 6, bisel giratorio con números de minutos y tachuelas doradas, brazalete dos tonos con cierre desplegable.",
+  "fotos": [
+   "7-rx-233-1.jpg"
+  ],
+  "tasado": true,
+  "estado_pieza": "Bueno",
+  "precios": {
+   "excelente": [
+    45000,
+    80000
+   ],
+   "bueno": [
+    25000,
+    45000
+   ],
+   "regular": [
+    10000,
+    20000
+   ]
+  },
+  "factores": "El fondo grabado dice '...METAL BEZEL' (probablemente 'BASE METAL BEZEL', primera palabra cortada en la foto) y '5 ATM', 'SWISS MOVT'. Precios estimados desde avisos internacionales de piezas similares años 90 (eBay UK US$75, Mercari US$80–81); no hay ventas cerradas en Chile.",
+  "confianza": "Media-baja"
+ }
  ]
 }
