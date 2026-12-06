@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-10-19",
+ "actualizado": "2026-12-06",
  "moneda": "CLP",
  "subcategorias": {
   "Autos a escala de colección": [
@@ -7654,6 +7654,40 @@
     ]
    },
    "factores": "Es un set de botellitas de distintos países e idiomas, más completo al conservar el minicajón. Le restan el óxido de las chapitas, los residuos interiores y que una chapita sea distinta. Es distinto de la minibotella suelta RX-157. Precio ajustado por el dueño al mercado local.",
+   "confianza": "Media-baja"
+  },
+  {
+   "id": "RX-230",
+   "nombre": "Lámpara de emergencia de ruta 'ROAD SAVER' británica, con luz ámbar fija y destellador superior, funcionando",
+   "categoria": "Automovilismo / Transporte",
+   "grupo": "Automovilismo y transporte",
+   "origen": "Gran Bretaña: la parte trasera dice 'British Reg'd No. 1019432' (número de diseño registrado). No aparece el fabricante. Probablemente de los años 60 o 70 (sin confirmar)",
+   "materiales": "Carcasa de plástico color crema con frente cromado acanalado, lente ámbar con ampolleta pequeña al frente, ampolleta destelladora en la parte superior y base de alambre cromado plegable. Medidas por confirmar",
+   "marcas": "'ROAD SAVER' en relieve al frente, interruptor con iconos de luz y 'OFF', y en la parte trasera 'British Reg'd No. 1019432'",
+   "estado": "Bueno: FUNCIONA, con la ampolleta delantera y la luz ámbar encendidas en las fotos. Tiene suciedad y el plástico está amarillado. Se ve algo de residuo oscuro alrededor de la ampolleta delantera (podría ser óxido o quemadura; sin confirmar). No se ve el compartimiento de pilas",
+   "descripcion": "Lámpara de emergencia para el borde del camino, británica, de la marca 'ROAD SAVER'. Tiene un frente cromado acanalado con una lente ámbar, una ampolleta destelladora arriba, un interruptor con posiciones de luz fija, luz intermitente y apagado, y un soporte de alambre cromado para dejarla de pie en la calzada. Se usaba para avisar de un auto detenido. En la parte trasera lleva el sello 'British Reg'd No. 1019432'. Está probada y funcionando, con suciedad y plástico amarillado. No se sabe qué pilas usa ni el año exacto.",
+   "fotos": [
+    "8-rx-230-1.jpg",
+    "9-rx-230-2.jpg",
+    "11-rx-230-3.jpg"
+   ],
+   "tasado": true,
+   "estado_pieza": "Bueno",
+   "precios": {
+    "excelente": [
+     30000,
+     50000
+    ],
+    "bueno": [
+     18000,
+     30000
+    ],
+    "regular": [
+     8000,
+     15000
+    ]
+   },
+   "factores": "Funciona y es británica, con diseño de época llamativo y buen atractivo para coleccionistas de autos y accesorios de carretera. Es plástico común y de fabricante desconocido, por eso no pasa de decenas de miles. Referencias (avisos, no ventas cerradas): un Road Saver en eBay EE.UU. a US$15,99, sin probar (https://www.ebay.com/itm/273010026987); lámparas británicas similares: Pifco unos £12–£18 (https://www.ebay.co.uk/itm/287476620532) y Ever Ready Motormate unos £18–£25 (https://www.ebay.ie/itm/820063723460). No se encontró ninguna venta cerrada ni aviso en Chile.",
    "confianza": "Media-baja"
   }
  ]
